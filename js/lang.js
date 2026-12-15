@@ -1,5 +1,6 @@
 const translations = {
   bg: {
+    nav_menu_label: "Меню",
     nav_home: "Начало",
     nav_story: "Нашата История",
     nav_mission: "Мисия",
@@ -223,6 +224,7 @@ const translations = {
   },
 
   en: {
+    nav_menu_label: "Menu",
     nav_home: "Home",
     nav_story: "Our Story",
     nav_mission: "Mission",
@@ -456,6 +458,11 @@ function setLanguage(lang) {
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
     const key = el.getAttribute("data-i18n-placeholder");
     if (translations[lang][key]) el.placeholder = translations[lang][key];
+  });
+  document.querySelectorAll("[data-i18n-aria-label]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-aria-label");
+    if (translations[lang][key])
+      el.setAttribute("aria-label", translations[lang][key]);
   });
   document.querySelectorAll(".lang-btn").forEach((b) => {
     b.classList.remove("active");
