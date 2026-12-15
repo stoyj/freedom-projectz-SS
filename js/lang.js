@@ -457,11 +457,15 @@ function setLanguage(lang) {
     const key = el.getAttribute("data-i18n-placeholder");
     if (translations[lang][key]) el.placeholder = translations[lang][key];
   });
-  document
-    .querySelectorAll(".lang-btn")
-    .forEach((b) => b.classList.remove("active"));
+  document.querySelectorAll(".lang-btn").forEach((b) => {
+    b.classList.remove("active");
+    b.setAttribute("aria-pressed", "false");
+  });
   const activeBtn = document.getElementById(`lang-${lang}`);
-  if (activeBtn) activeBtn.classList.add("active");
+  if (activeBtn) {
+    activeBtn.classList.add("active");
+    activeBtn.setAttribute("aria-pressed", "true");
+  }
 }
 
 function initLanguage() {
