@@ -470,6 +470,7 @@ body {
 .footer-logo {
   font-family: "Playfair Display", serif;
   font-size: 1.8rem;
+  font-weight: 700;
   color: #ffffff;
   margin: 0 0 0.5rem 0;
 }
