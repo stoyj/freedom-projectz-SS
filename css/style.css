@@ -85,6 +85,28 @@ body {
   border: 0;
 }
 
+/* Линк „Към съдържанието“ — вижда се само при Tab / Skip link — visible only on keyboard focus */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 2000;
+  background: var(--accent);
+  color: #ffffff;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0 0 8px 8px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+main:focus {
+  outline: none;
+}
+
 /* ===== HERO СЕКЦИЯ ===== */
 .hero {
   min-height: 100vh;

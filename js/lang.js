@@ -1,5 +1,6 @@
 const translations = {
   bg: {
+    skip_to_content: "Към съдържанието",
     nav_menu_label: "Меню",
     nav_home: "Начало",
     nav_story: "Нашата История",
@@ -224,6 +225,7 @@ const translations = {
   },
 
   en: {
+    skip_to_content: "Skip to content",
     nav_menu_label: "Menu",
     nav_home: "Home",
     nav_story: "Our Story",
