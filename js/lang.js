@@ -2,6 +2,8 @@ const translations = {
   bg: {
     skip_to_content: "Към съдържанието",
     nav_menu_label: "Меню",
+    social_facebook: "Facebook (отваря се в нов раздел)",
+    social_instagram: "Instagram (отваря се в нов раздел)",
     nav_home: "Начало",
     nav_story: "Нашата История",
     nav_mission: "Мисия",
@@ -227,6 +229,8 @@ const translations = {
   en: {
     skip_to_content: "Skip to content",
     nav_menu_label: "Menu",
+    social_facebook: "Facebook (opens in a new tab)",
+    social_instagram: "Instagram (opens in a new tab)",
     nav_home: "Home",
     nav_story: "Our Story",
     nav_mission: "Mission",
