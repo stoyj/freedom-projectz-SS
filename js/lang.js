@@ -14,6 +14,7 @@ const translations = {
     hero_btn_primary: "Подкрепи",
     hero_btn_secondary: "Нашата История",
 
+    mission_strip_title: "В какво вярваме",
     mission_card1_title: "Любов в действие",
     mission_card1_text:
       "Вярваме че любовта не е само дума — тя се вижда в малките жестове към хората около нас.",
@@ -236,6 +237,7 @@ const translations = {
     hero_btn_primary: "Support Us",
     hero_btn_secondary: "Our Story",
 
+    mission_strip_title: "What we believe",
     mission_card1_title: "Love in action",
     mission_card1_text:
       "We believe love is not just a word — it is seen in small gestures toward the people around us.",
