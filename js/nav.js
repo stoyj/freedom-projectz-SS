@@ -8,7 +8,10 @@ async function loadNav() {
     const toggle = document.getElementById("navToggle");
     const menu = document.getElementById("navMenu");
     if (toggle && menu) {
-      toggle.addEventListener("click", () => menu.classList.toggle("open"));
+      toggle.addEventListener("click", () => {
+        const isOpen = menu.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", String(isOpen));
+      });
     }
     if (typeof initLanguage === "function") initLanguage();
   } catch (err) {

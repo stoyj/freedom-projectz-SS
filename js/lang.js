@@ -1,5 +1,9 @@
 const translations = {
   bg: {
+    skip_to_content: "Към съдържанието",
+    nav_menu_label: "Меню",
+    social_facebook: "Facebook (отваря се в нов раздел)",
+    social_instagram: "Instagram (отваря се в нов раздел)",
     nav_home: "Начало",
     nav_story: "Нашата История",
     nav_mission: "Мисия",
@@ -14,6 +18,7 @@ const translations = {
     hero_btn_primary: "Подкрепи",
     hero_btn_secondary: "Нашата История",
 
+    mission_strip_title: "В какво вярваме",
     mission_card1_title: "Любов в действие",
     mission_card1_text:
       "Вярваме че любовта не е само дума — тя се вижда в малките жестове към хората около нас.",
@@ -222,6 +227,10 @@ const translations = {
   },
 
   en: {
+    skip_to_content: "Skip to content",
+    nav_menu_label: "Menu",
+    social_facebook: "Facebook (opens in a new tab)",
+    social_instagram: "Instagram (opens in a new tab)",
     nav_home: "Home",
     nav_story: "Our Story",
     nav_mission: "Mission",
@@ -236,6 +245,7 @@ const translations = {
     hero_btn_primary: "Support Us",
     hero_btn_secondary: "Our Story",
 
+    mission_strip_title: "What we believe",
     mission_card1_title: "Love in action",
     mission_card1_text:
       "We believe love is not just a word — it is seen in small gestures toward the people around us.",
@@ -455,11 +465,20 @@ function setLanguage(lang) {
     const key = el.getAttribute("data-i18n-placeholder");
     if (translations[lang][key]) el.placeholder = translations[lang][key];
   });
-  document
-    .querySelectorAll(".lang-btn")
-    .forEach((b) => b.classList.remove("active"));
+  document.querySelectorAll("[data-i18n-aria-label]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-aria-label");
+    if (translations[lang][key])
+      el.setAttribute("aria-label", translations[lang][key]);
+  });
+  document.querySelectorAll(".lang-btn").forEach((b) => {
+    b.classList.remove("active");
+    b.setAttribute("aria-pressed", "false");
+  });
   const activeBtn = document.getElementById(`lang-${lang}`);
-  if (activeBtn) activeBtn.classList.add("active");
+  if (activeBtn) {
+    activeBtn.classList.add("active");
+    activeBtn.setAttribute("aria-pressed", "true");
+  }
 }
 
 function initLanguage() {
